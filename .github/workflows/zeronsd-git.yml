@@ -16,7 +16,7 @@ jobs:
           fetch-depth: 0
 
       - name: Publish zeronsd to the AUR
-        uses: KSXGitHub/github-actions-deploy-aur@v4.1.3
+        uses: KSXGitHub/github-actions-deploy-aur@v4.2.0
         with:
           pkgname: zeronsd-git
           pkgbuild: ./zeronsd-git/PKGBUILD
